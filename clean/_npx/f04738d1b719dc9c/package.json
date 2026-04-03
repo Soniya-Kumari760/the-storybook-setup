@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@storybook/cli": "^10.3.4"
+  },
+  "_npx": {
+    "packages": [
+      "@storybook/cli@10.3.4"
+    ]
+  }
+}

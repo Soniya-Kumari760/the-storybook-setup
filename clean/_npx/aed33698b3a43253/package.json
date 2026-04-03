@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "create-storybook": "^10.3.4"
+  },
+  "_npx": {
+    "packages": [
+      "create-storybook@10.3.4"
+    ]
+  }
+}

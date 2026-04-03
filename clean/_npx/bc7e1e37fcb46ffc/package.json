@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "storybook": "^10.3.4"
+  },
+  "_npx": {
+    "packages": [
+      "storybook@latest"
+    ]
+  }
+}
